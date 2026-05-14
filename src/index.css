@@ -223,6 +223,15 @@ a:hover {
     padding: 4rem 0;
   }
   .container {
-    padding: 0 1.5rem;
+    padding: 0 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+  .section {
+    padding: 3rem 0;
   }
 }

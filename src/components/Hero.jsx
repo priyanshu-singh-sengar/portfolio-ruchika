@@ -57,7 +57,7 @@ const Hero = () => {
           </div>
 
           <div className="social-links">
-            <a href="#" className="social-icon" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/ruchika-singh-b1a868282/?skipRedirect=true" target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="LinkedIn">
               <LinkedinIcon size={20} />
             </a>
           </div>
